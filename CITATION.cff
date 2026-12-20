@@ -1,0 +1,53 @@
+cff-version: 1.2.0
+
+message: "If you use this software, experimental results, or associated research materials, please cite this repository and the accompanying manuscript."
+
+title: "Fractional-Order Collective Intelligence for Progressive Mathematical Discovery and Complementary Solution Construction in NP-Hard Optimization"
+
+authors:
+  - family-names: Rokaya
+    given-names: Mahmoud
+    affiliation: "Taif University, Saudi Arabia"
+
+type: software
+
+version: "1.0.0"
+
+license: CC-BY-4.0
+
+repository-code: "https://github.com/mahmoudrokaya/FOCI-Fractional-Order-Collective-Intelligence"
+
+url: "https://github.com/mahmoudrokaya/FOCI-Fractional-Order-Collective-Intelligence"
+
+abstract: >
+  Fractional-Order Collective Intelligence (FOCI) provides a unified
+  mathematical and computational framework for progressive mathematical
+  specification discovery, readiness-dependent feasible construction,
+  complementary collective solution construction, and resource-constrained
+  optimization. The framework integrates mathematical evidence acquisition,
+  distributed objective evaluation, adaptive expert recruitment, and
+  fractional-order historical weighting. The repository contains source
+  code, experimental configurations, benchmark source information,
+  computational results, statistical analyses, and reproducibility
+  documentation. The experimental evaluation investigates constrained
+  graph partitioning using publicly accessible graph and image-derived
+  benchmarks, with developmental, independent-evaluation, and reserve
+  populations. The results distinguish operational mechanism validation
+  from comparative optimization superiority.
+
+keywords:
+  - Fractional-Order Collective Intelligence
+  - Fractional Calculus
+  - Fractional-Order Memory
+  - Collective Intelligence
+  - Mathematical Discovery
+  - Complementary Solution Construction
+  - NP-Hard Optimization
+  - Distributed Optimization
+  - Multi-Agent Systems
+  - Constrained Graph Partitioning
+  - Adaptive Expert Recruitment
+  - Constraint Acquisition
+  - Resource-Constrained Optimization
+  - Computational Intelligence
+  - Reproducible Research
