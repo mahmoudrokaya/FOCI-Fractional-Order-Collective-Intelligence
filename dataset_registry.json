@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "project": "FOCI",
+  "source_count": 184,
+  "calibration_designated_missing": 40,
+  "direct_download_urls_verified": false,
+  "raw_data_redistributed": false,
+  "datasets": [
+    {
+      "dataset": "Walshaw",
+      "name": "Walshaw Graph Partitioning Archive",
+      "provider_url": "https://chriswalshaw.co.uk/partition/",
+      "acquisition": "Obtain exact original file from provider; use source_allocation.csv for path and SHA-256. Supply verified direct URL or local file to utility.",
+      "license_status": "Provider and source-specific terms require verification",
+      "population_counts": {
+        "DEVELOPMENT": 2,
+        "EXPLORATORY_RESERVE": 4,
+        "INDEPENDENT_EVALUATION": 13
+      }
+    },
+    {
+      "dataset": "SuiteSparse",
+      "name": "SuiteSparse Matrix Collection",
+      "provider_url": "https://sparse.tamu.edu/",
+      "acquisition": "Obtain exact original file from provider; use source_allocation.csv for path and SHA-256. Supply verified direct URL or local file to utility.",
+      "license_status": "Provider and source-specific terms require verification",
+      "population_counts": {
+        "DEVELOPMENT": 4,
+        "EXPLORATORY_RESERVE": 7,
+        "INDEPENDENT_EVALUATION": 26
+      }
+    },
+    {
+      "dataset": "NetworkRepository",
+      "name": "Network Repository",
+      "provider_url": "https://networkrepository.com/",
+      "acquisition": "Obtain exact original file from provider; use source_allocation.csv for path and SHA-256. Supply verified direct URL or local file to utility.",
+      "license_status": "Provider and source-specific terms require verification",
+      "population_counts": {
+        "DEVELOPMENT": 3,
+        "EXPLORATORY_RESERVE": 6,
+        "INDEPENDENT_EVALUATION": 21
+      }
+    },
+    {
+      "dataset": "BSDS500",
+      "name": "Berkeley Segmentation Dataset",
+      "provider_url": "https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/grouping/resources.html",
+      "acquisition": "Obtain exact original file from provider; use source_allocation.csv for path and SHA-256. Supply verified direct URL or local file to utility.",
+      "license_status": "Provider and source-specific terms require verification",
+      "population_counts": {
+        "DEVELOPMENT": 5,
+        "EXPLORATORY_RESERVE": 15,
+        "INDEPENDENT_EVALUATION": 30
+      }
+    },
+    {
+      "dataset": "USC-SIPI",
+      "name": "USC-SIPI Image Database",
+      "provider_url": "https://sipi.usc.edu/database/",
+      "acquisition": "Obtain exact original file from provider; use source_allocation.csv for path and SHA-256. Supply verified direct URL or local file to utility.",
+      "license_status": "Provider and source-specific terms require verification",
+      "population_counts": {
+        "DEVELOPMENT": 5,
+        "EXPLORATORY_RESERVE": 12,
+        "INDEPENDENT_EVALUATION": 30
+      }
+    },
+    {
+      "dataset": "SNAP",
+      "name": "Stanford Network Analysis Project",
+      "provider_url": "https://snap.stanford.edu/data/",
+      "acquisition": "Obtain exact original file from provider; use source_allocation.csv for path and SHA-256. Supply verified direct URL or local file to utility.",
+      "license_status": "Provider and source-specific terms require verification",
+      "population_counts": {
+        "DEVELOPMENT": 1
+      }
+    }
+  ]
+}
