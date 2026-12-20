@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "input_sha256": "8ce37de3fb8b2ef5321c7e536598c031b2fb1077069d2a3beb6ba37445138aa0",
+  "quick": false,
+  "solver_reps": 2,
+  "split": {
+    "calibration_case_ids": [
+      "N12_R0_MAX_CUT",
+      "N12_R0_MIN_BISECTION",
+      "N12_R0_MIN_VERTEX_COVER",
+      "N12_R1_MAX_CUT",
+      "N12_R1_MIN_BISECTION",
+      "N12_R1_MIN_VERTEX_COVER",
+      "N6_R0_MAX_CUT",
+      "N6_R0_MIN_BISECTION",
+      "N6_R0_MIN_VERTEX_COVER",
+      "N6_R1_MAX_CUT",
+      "N6_R1_MIN_BISECTION",
+      "N6_R1_MIN_VERTEX_COVER",
+      "N8_R0_MAX_CUT",
+      "N8_R0_MIN_BISECTION",
+      "N8_R0_MIN_VERTEX_COVER",
+      "N8_R1_MAX_CUT",
+      "N8_R1_MIN_BISECTION",
+      "N8_R1_MIN_VERTEX_COVER"
+    ],
+    "diagnostic_case_ids": [
+      "N12_R2_MAX_CUT",
+      "N12_R2_MIN_BISECTION",
+      "N12_R2_MIN_VERTEX_COVER",
+      "N6_R2_MAX_CUT",
+      "N6_R2_MIN_BISECTION",
+      "N6_R2_MIN_VERTEX_COVER",
+      "N8_R2_MAX_CUT",
+      "N8_R2_MIN_BISECTION",
+      "N8_R2_MIN_VERTEX_COVER"
+    ],
+    "ready_calibration_views": 144,
+    "diagnostic_source_rows": 15120,
+    "diagnostic_scenarios": 1890,
+    "diagnostic_previously_seen_in_CP01": true,
+    "calibration_selection": "one hash-min ready collective-opportunity source per case/expert/protocol/regime"
+  },
+  "profiles": [
+    [
+      1,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      6,
+      6
+    ]
+  ],
+  "source_hashes": {
+    "legacy_optimizer.py": "24a90b8be0bc3599f9b58261dc73b435be9bc5620307784fee03d0a142e4d766",
+    "optimizer_cp02.py": "cc30a83092949b885b3f33ef6fcbfcabcc84d4e85130c32c6906d1429a259eb4",
+    "run_cp02.py": "889dfb30a0d942c1973782c27418d1ae7bd11216dd764328498338131e6f8701",
+    "self_tests.py": "10ddc3a4cfb5808014f1d058b9d5aad52d5b91440c1d8f6e5a5c66d84455fa82"
+  }
+}

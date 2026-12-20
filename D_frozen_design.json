@@ -1,0 +1,193 @@
+{
+  "selection_basis": "CP02A-C calibration only; diagnostic outcomes not used",
+  "roles": {
+    "central": "82645c542be06f06d40a",
+    "independent": "7d8e71dab91638813e4e",
+    "reconcile": "6e7c24b4ce220029c721",
+    "reserve_control": "86b22493428585ddca38",
+    "fractional_optimized": "c4c054cf59b0b509fc87",
+    "nonfractional_optimized": "872fe751ddf21217e54b",
+    "memory_matched_control": "757e2ed8f50f2800b2f5",
+    "rotate_matched_control": "28baa84426b161941d5c",
+    "no_memory_matched_control": "744551f59ad8ef926783",
+    "alternate_scoring": "ca445e0348073c29b513",
+    "cp01_anchor_fractional": "1283b6e9adbe68182d18",
+    "cp01_anchor_central": "839a6d61bb9fa75973ff"
+  },
+  "configs": [
+    {
+      "method": "CENTRAL_LOCAL",
+      "work_scale": 3,
+      "wire_scale": 6,
+      "score_mode": "FULL",
+      "memory_alpha": null,
+      "memory_window": 16,
+      "exp_decay": 0.75,
+      "stall_threshold": 3,
+      "reserve_size": 1,
+      "enable_recruit": true
+    },
+    {
+      "method": "INDEPENDENT_PARALLEL",
+      "work_scale": 3,
+      "wire_scale": 6,
+      "score_mode": "FULL",
+      "memory_alpha": null,
+      "memory_window": 16,
+      "exp_decay": 0.75,
+      "stall_threshold": 3,
+      "reserve_size": 1,
+      "enable_recruit": true
+    },
+    {
+      "method": "RECONCILE",
+      "work_scale": 3,
+      "wire_scale": 6,
+      "score_mode": "DELTA",
+      "memory_alpha": null,
+      "memory_window": 16,
+      "exp_decay": 0.75,
+      "stall_threshold": 3,
+      "reserve_size": 1,
+      "enable_recruit": true
+    },
+    {
+      "method": "RECOVERY_RESERVE",
+      "work_scale": 3,
+      "wire_scale": 6,
+      "score_mode": "DELTA",
+      "memory_alpha": null,
+      "memory_window": 16,
+      "exp_decay": 0.75,
+      "stall_threshold": 3,
+      "reserve_size": 1,
+      "enable_recruit": true
+    },
+    {
+      "method": "MIX_FRACTIONAL",
+      "work_scale": 3,
+      "wire_scale": 6,
+      "score_mode": "DELTA",
+      "memory_alpha": 0.75,
+      "memory_window": 32,
+      "exp_decay": 0.75,
+      "stall_threshold": 5,
+      "reserve_size": 0,
+      "enable_recruit": true
+    },
+    {
+      "method": "MIX_EXPONENTIAL",
+      "work_scale": 3,
+      "wire_scale": 6,
+      "score_mode": "DELTA",
+      "memory_alpha": null,
+      "memory_window": 32,
+      "exp_decay": 0.9,
+      "stall_threshold": 8,
+      "reserve_size": 0,
+      "enable_recruit": false
+    },
+    {
+      "method": "MIX_EXPONENTIAL",
+      "work_scale": 3,
+      "wire_scale": 6,
+      "score_mode": "DELTA",
+      "memory_alpha": null,
+      "memory_window": 32,
+      "exp_decay": 0.9,
+      "stall_threshold": 5,
+      "reserve_size": 0,
+      "enable_recruit": true
+    },
+    {
+      "method": "MIX_ROTATE_EXTRA",
+      "work_scale": 3,
+      "wire_scale": 6,
+      "score_mode": "DELTA",
+      "memory_alpha": null,
+      "memory_window": 16,
+      "exp_decay": 0.75,
+      "stall_threshold": 5,
+      "reserve_size": 0,
+      "enable_recruit": true
+    },
+    {
+      "method": "MIX_NO_MEMORY",
+      "work_scale": 3,
+      "wire_scale": 6,
+      "score_mode": "DELTA",
+      "memory_alpha": null,
+      "memory_window": 16,
+      "exp_decay": 0.75,
+      "stall_threshold": 5,
+      "reserve_size": 0,
+      "enable_recruit": true
+    },
+    {
+      "method": "MIX_FRACTIONAL",
+      "work_scale": 3,
+      "wire_scale": 6,
+      "score_mode": "FULL",
+      "memory_alpha": 0.75,
+      "memory_window": 32,
+      "exp_decay": 0.75,
+      "stall_threshold": 5,
+      "reserve_size": 0,
+      "enable_recruit": true
+    },
+    {
+      "method": "MIX_FRACTIONAL",
+      "work_scale": 3,
+      "wire_scale": 3,
+      "score_mode": "FULL",
+      "memory_alpha": 0.5,
+      "memory_window": 16,
+      "exp_decay": 0.75,
+      "stall_threshold": 3,
+      "reserve_size": 1,
+      "enable_recruit": true
+    },
+    {
+      "method": "CENTRAL_LOCAL",
+      "work_scale": 3,
+      "wire_scale": 3,
+      "score_mode": "FULL",
+      "memory_alpha": null,
+      "memory_window": 16,
+      "exp_decay": 0.75,
+      "stall_threshold": 3,
+      "reserve_size": 1,
+      "enable_recruit": true
+    }
+  ],
+  "matched_pairs": [
+    [
+      "fractional_optimized",
+      "memory_matched_control"
+    ],
+    [
+      "fractional_optimized",
+      "rotate_matched_control"
+    ],
+    [
+      "fractional_optimized",
+      "no_memory_matched_control"
+    ],
+    [
+      "fractional_optimized",
+      "alternate_scoring"
+    ],
+    [
+      "fractional_optimized",
+      "central"
+    ],
+    [
+      "fractional_optimized",
+      "independent"
+    ],
+    [
+      "fractional_optimized",
+      "reconcile"
+    ]
+  ]
+}

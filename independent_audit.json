@@ -1,0 +1,14 @@
+{
+  "status": "AUDIT_PASSED",
+  "outcomes_checked": 406080,
+  "stage_rows": {
+    "CP02A_RESOURCE": 17280,
+    "CP02B_MEMORY": 12096,
+    "CP02C_ORGANIZATION": 13824,
+    "CP02D_DIAGNOSTIC": 362880
+  },
+  "unique_solver_inputs": 42964,
+  "deterministic_replays": 138,
+  "intermediate_scores_checked": 21772,
+  "protected_data_loaded": false
+}

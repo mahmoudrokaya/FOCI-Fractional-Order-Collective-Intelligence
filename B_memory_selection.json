@@ -1,0 +1,50 @@
+{
+  "fractional": {
+    "method": "MIX_FRACTIONAL",
+    "work_scale": 3,
+    "wire_scale": 6,
+    "score_mode": "DELTA",
+    "memory_alpha": 0.75,
+    "memory_window": 32,
+    "exp_decay": 0.75,
+    "stall_threshold": 3,
+    "reserve_size": 1,
+    "enable_recruit": true
+  },
+  "nonfractional_memory": {
+    "method": "MIX_EXPONENTIAL",
+    "work_scale": 3,
+    "wire_scale": 6,
+    "score_mode": "DELTA",
+    "memory_alpha": null,
+    "memory_window": 32,
+    "exp_decay": 0.9,
+    "stall_threshold": 3,
+    "reserve_size": 1,
+    "enable_recruit": true
+  },
+  "matched_rotate": {
+    "method": "MIX_ROTATE_EXTRA",
+    "work_scale": 3,
+    "wire_scale": 6,
+    "score_mode": "DELTA",
+    "memory_alpha": null,
+    "memory_window": 16,
+    "exp_decay": 0.75,
+    "stall_threshold": 3,
+    "reserve_size": 1,
+    "enable_recruit": true
+  },
+  "no_memory": {
+    "method": "MIX_NO_MEMORY",
+    "work_scale": 3,
+    "wire_scale": 6,
+    "score_mode": "DELTA",
+    "memory_alpha": null,
+    "memory_window": 16,
+    "exp_decay": 0.75,
+    "stall_threshold": 3,
+    "reserve_size": 1,
+    "enable_recruit": true
+  }
+}

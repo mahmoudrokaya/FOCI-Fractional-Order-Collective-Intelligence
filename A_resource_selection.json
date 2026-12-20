@@ -1,0 +1,54 @@
+{
+  "work_scale": 3,
+  "wire_scale": 6,
+  "score_mode": "DELTA",
+  "provisional_source": {
+    "config_id": "cd48ed54a5a0183e7cff",
+    "config": {
+      "method": "MIX_FRACTIONAL",
+      "work_scale": 3,
+      "wire_scale": 6,
+      "score_mode": "DELTA",
+      "memory_alpha": 0.5,
+      "memory_window": 16,
+      "exp_decay": 0.75,
+      "stall_threshold": 3,
+      "reserve_size": 1,
+      "enable_recruit": true
+    },
+    "opportunity": "ALL",
+    "cases": 18,
+    "macro_feasible": 1.0,
+    "macro_optimal": 0.8888888888888888,
+    "macro_gap_failure_penalty": 0.015509259259259242,
+    "macro_work": 6227.0,
+    "macro_wire": 687612.4444444445,
+    "macro_work_util": 0.5540112132774316,
+    "macro_wire_util": 0.9991857960390943
+  },
+  "best_quality_reference": {
+    "config_id": "cd48ed54a5a0183e7cff",
+    "config": {
+      "method": "MIX_FRACTIONAL",
+      "work_scale": 3,
+      "wire_scale": 6,
+      "score_mode": "DELTA",
+      "memory_alpha": 0.5,
+      "memory_window": 16,
+      "exp_decay": 0.75,
+      "stall_threshold": 3,
+      "reserve_size": 1,
+      "enable_recruit": true
+    },
+    "opportunity": "ALL",
+    "cases": 18,
+    "macro_feasible": 1.0,
+    "macro_optimal": 0.8888888888888888,
+    "macro_gap_failure_penalty": 0.015509259259259242,
+    "macro_work": 6227.0,
+    "macro_wire": 687612.4444444445,
+    "macro_work_util": 0.5540112132774316,
+    "macro_wire_util": 0.9991857960390943
+  },
+  "rule": "within 2pp case-macro feasible and 5pp case-macro optimal of best integrated candidate, smallest sum of public cap multipliers, then quality/cost; engineering choice, not final selection"
+}

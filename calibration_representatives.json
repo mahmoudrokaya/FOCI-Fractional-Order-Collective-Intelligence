@@ -1,0 +1,1154 @@
+[
+  {
+    "case_id": "N12_R0_MAX_CUT",
+    "run_id": "N12_R0_MAX_CUT|SC03-HOTSPOT|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R0_MAX_CUT",
+    "run_id": "N12_R0_MAX_CUT|UM07|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R0_MAX_CUT",
+    "run_id": "N12_R0_MAX_CUT|UM04-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R0_MAX_CUT",
+    "run_id": "N12_R0_MAX_CUT|UM07|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R0_MAX_CUT",
+    "run_id": "N12_R0_MAX_CUT|UM07|50|8|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R0_MAX_CUT",
+    "run_id": "N12_R0_MAX_CUT|UM03-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R0_MAX_CUT",
+    "run_id": "N12_R0_MAX_CUT|UM04-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R0_MAX_CUT",
+    "run_id": "N12_R0_MAX_CUT|SC02-STRATIFIED|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R0_MIN_BISECTION",
+    "run_id": "N12_R0_MIN_BISECTION|UM04-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R0_MIN_BISECTION",
+    "run_id": "N12_R0_MIN_BISECTION|SC02-STRATIFIED|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R0_MIN_BISECTION",
+    "run_id": "N12_R0_MIN_BISECTION|UM02-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R0_MIN_BISECTION",
+    "run_id": "N12_R0_MIN_BISECTION|SC01-WINDOW|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R0_MIN_BISECTION",
+    "run_id": "N12_R0_MIN_BISECTION|UM07|50|8|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R0_MIN_BISECTION",
+    "run_id": "N12_R0_MIN_BISECTION|SC02-STRATIFIED|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R0_MIN_BISECTION",
+    "run_id": "N12_R0_MIN_BISECTION|UM07|50|8|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R0_MIN_BISECTION",
+    "run_id": "N12_R0_MIN_BISECTION|UM04-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R0_MIN_VERTEX_COVER",
+    "run_id": "N12_R0_MIN_VERTEX_COVER|SC03-HOTSPOT|50|4|75|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R0_MIN_VERTEX_COVER",
+    "run_id": "N12_R0_MIN_VERTEX_COVER|UM03-R1|50|4|75|ID03-SHARED-CORE|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R0_MIN_VERTEX_COVER",
+    "run_id": "N12_R0_MIN_VERTEX_COVER|SC02-STRATIFIED|50|4|125|ID03-SHARED-CORE|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R0_MIN_VERTEX_COVER",
+    "run_id": "N12_R0_MIN_VERTEX_COVER|UM02-R1|50|4|75|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R0_MIN_VERTEX_COVER",
+    "run_id": "N12_R0_MIN_VERTEX_COVER|UM03-R1|50|8|125|ID03-SHARED-CORE|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R0_MIN_VERTEX_COVER",
+    "run_id": "N12_R0_MIN_VERTEX_COVER|UM04-R1|50|4|75|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R0_MIN_VERTEX_COVER",
+    "run_id": "N12_R0_MIN_VERTEX_COVER|UM03-R1|50|4|75|ID03-SHARED-CORE|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R0_MIN_VERTEX_COVER",
+    "run_id": "N12_R0_MIN_VERTEX_COVER|UM07|50|8|75|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R1_MAX_CUT",
+    "run_id": "N12_R1_MAX_CUT|UM03-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R1_MAX_CUT",
+    "run_id": "N12_R1_MAX_CUT|SC01-WINDOW|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R1_MAX_CUT",
+    "run_id": "N12_R1_MAX_CUT|SC02-STRATIFIED|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R1_MAX_CUT",
+    "run_id": "N12_R1_MAX_CUT|SC02-STRATIFIED|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R1_MAX_CUT",
+    "run_id": "N12_R1_MAX_CUT|UM04-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R1_MAX_CUT",
+    "run_id": "N12_R1_MAX_CUT|UM04-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R1_MAX_CUT",
+    "run_id": "N12_R1_MAX_CUT|SC03-HOTSPOT|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R1_MAX_CUT",
+    "run_id": "N12_R1_MAX_CUT|UM03-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R1_MIN_BISECTION",
+    "run_id": "N12_R1_MIN_BISECTION|UM03-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R1_MIN_BISECTION",
+    "run_id": "N12_R1_MIN_BISECTION|SC01-WINDOW|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R1_MIN_BISECTION",
+    "run_id": "N12_R1_MIN_BISECTION|SC02-STRATIFIED|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R1_MIN_BISECTION",
+    "run_id": "N12_R1_MIN_BISECTION|UM04-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R1_MIN_BISECTION",
+    "run_id": "N12_R1_MIN_BISECTION|SC02-STRATIFIED|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R1_MIN_BISECTION",
+    "run_id": "N12_R1_MIN_BISECTION|SC02-STRATIFIED|50|8|125|ID02-INDEPENDENT|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R1_MIN_BISECTION",
+    "run_id": "N12_R1_MIN_BISECTION|SC03-HOTSPOT|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R1_MIN_BISECTION",
+    "run_id": "N12_R1_MIN_BISECTION|SC03-HOTSPOT|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R1_MIN_VERTEX_COVER",
+    "run_id": "N12_R1_MIN_VERTEX_COVER|SC02-STRATIFIED|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R1_MIN_VERTEX_COVER",
+    "run_id": "N12_R1_MIN_VERTEX_COVER|SC03-HOTSPOT|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R1_MIN_VERTEX_COVER",
+    "run_id": "N12_R1_MIN_VERTEX_COVER|UM03-R1|50|4|75|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R1_MIN_VERTEX_COVER",
+    "run_id": "N12_R1_MIN_VERTEX_COVER|UM03-R1|50|4|75|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N12_R1_MIN_VERTEX_COVER",
+    "run_id": "N12_R1_MIN_VERTEX_COVER|UM07|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R1_MIN_VERTEX_COVER",
+    "run_id": "N12_R1_MIN_VERTEX_COVER|UM07|50|4|125|ID03-SHARED-CORE|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R1_MIN_VERTEX_COVER",
+    "run_id": "N12_R1_MIN_VERTEX_COVER|SC03-HOTSPOT|50|4|125|ID03-SHARED-CORE|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N12_R1_MIN_VERTEX_COVER",
+    "run_id": "N12_R1_MIN_VERTEX_COVER|UM04-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N6_R0_MAX_CUT",
+    "run_id": "N6_R0_MAX_CUT|UM07|50|4|125|ID02-INDEPENDENT|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MAX_CUT",
+    "run_id": "N6_R0_MAX_CUT|UM03-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MAX_CUT",
+    "run_id": "N6_R0_MAX_CUT|UM02-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MAX_CUT",
+    "run_id": "N6_R0_MAX_CUT|UM02-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MAX_CUT",
+    "run_id": "N6_R0_MAX_CUT|UM03-R1|50|8|125|ID02-INDEPENDENT|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MAX_CUT",
+    "run_id": "N6_R0_MAX_CUT|UM02-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N6_R0_MAX_CUT",
+    "run_id": "N6_R0_MAX_CUT|SC02-STRATIFIED|50|8|125|ID02-INDEPENDENT|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MAX_CUT",
+    "run_id": "N6_R0_MAX_CUT|SC02-STRATIFIED|50|8|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MIN_BISECTION",
+    "run_id": "N6_R0_MIN_BISECTION|UM04-R1|50|4|125|ID02-INDEPENDENT|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MIN_BISECTION",
+    "run_id": "N6_R0_MIN_BISECTION|UM07|50|4|125|ID03-SHARED-CORE|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MIN_BISECTION",
+    "run_id": "N6_R0_MIN_BISECTION|SC03-HOTSPOT|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MIN_BISECTION",
+    "run_id": "N6_R0_MIN_BISECTION|UM03-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MIN_BISECTION",
+    "run_id": "N6_R0_MIN_BISECTION|SC02-STRATIFIED|50|4|125|ID02-INDEPENDENT|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N6_R0_MIN_BISECTION",
+    "run_id": "N6_R0_MIN_BISECTION|UM07|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N6_R0_MIN_BISECTION",
+    "run_id": "N6_R0_MIN_BISECTION|UM04-R1|50|8|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MIN_BISECTION",
+    "run_id": "N6_R0_MIN_BISECTION|UM02-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N6_R0_MIN_VERTEX_COVER",
+    "run_id": "N6_R0_MIN_VERTEX_COVER|SC02-STRATIFIED|50|4|125|ID02-INDEPENDENT|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MIN_VERTEX_COVER",
+    "run_id": "N6_R0_MIN_VERTEX_COVER|SC03-HOTSPOT|50|4|75|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MIN_VERTEX_COVER",
+    "run_id": "N6_R0_MIN_VERTEX_COVER|UM07|50|4|125|ID02-INDEPENDENT|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MIN_VERTEX_COVER",
+    "run_id": "N6_R0_MIN_VERTEX_COVER|SC03-HOTSPOT|50|4|75|ID02-INDEPENDENT|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MIN_VERTEX_COVER",
+    "run_id": "N6_R0_MIN_VERTEX_COVER|UM03-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N6_R0_MIN_VERTEX_COVER",
+    "run_id": "N6_R0_MIN_VERTEX_COVER|UM07|50|4|75|ID03-SHARED-CORE|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N6_R0_MIN_VERTEX_COVER",
+    "run_id": "N6_R0_MIN_VERTEX_COVER|UM07|50|8|75|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R0_MIN_VERTEX_COVER",
+    "run_id": "N6_R0_MIN_VERTEX_COVER|UM07|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N6_R1_MAX_CUT",
+    "run_id": "N6_R1_MAX_CUT|UM04-R1|50|4|125|ID03-SHARED-CORE|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R1_MAX_CUT",
+    "run_id": "N6_R1_MAX_CUT|UM07|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R1_MAX_CUT",
+    "run_id": "N6_R1_MAX_CUT|SC01-WINDOW|50|4|75|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R1_MAX_CUT",
+    "run_id": "N6_R1_MAX_CUT|SC01-WINDOW|50|4|75|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R1_MAX_CUT",
+    "run_id": "N6_R1_MAX_CUT|SC03-HOTSPOT|50|8|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R1_MAX_CUT",
+    "run_id": "N6_R1_MAX_CUT|UM04-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N6_R1_MAX_CUT",
+    "run_id": "N6_R1_MAX_CUT|UM07|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N6_R1_MAX_CUT",
+    "run_id": "N6_R1_MAX_CUT|UM04-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N6_R1_MIN_BISECTION",
+    "run_id": "N6_R1_MIN_BISECTION|UM03-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R1_MIN_BISECTION",
+    "run_id": "N6_R1_MIN_BISECTION|SC01-WINDOW|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R1_MIN_BISECTION",
+    "run_id": "N6_R1_MIN_BISECTION|UM07|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R1_MIN_BISECTION",
+    "run_id": "N6_R1_MIN_BISECTION|SC01-WINDOW|50|4|75|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R1_MIN_BISECTION",
+    "run_id": "N6_R1_MIN_BISECTION|UM03-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N6_R1_MIN_BISECTION",
+    "run_id": "N6_R1_MIN_BISECTION|UM07|50|8|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R1_MIN_BISECTION",
+    "run_id": "N6_R1_MIN_BISECTION|SC03-HOTSPOT|50|8|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R1_MIN_BISECTION",
+    "run_id": "N6_R1_MIN_BISECTION|UM03-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N6_R1_MIN_VERTEX_COVER",
+    "run_id": "N6_R1_MIN_VERTEX_COVER|UM07|50|4|75|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R1_MIN_VERTEX_COVER",
+    "run_id": "N6_R1_MIN_VERTEX_COVER|SC03-HOTSPOT|50|4|125|ID03-SHARED-CORE|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R1_MIN_VERTEX_COVER",
+    "run_id": "N6_R1_MIN_VERTEX_COVER|UM03-R1|50|4|75|ID03-SHARED-CORE|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R1_MIN_VERTEX_COVER",
+    "run_id": "N6_R1_MIN_VERTEX_COVER|SC03-HOTSPOT|50|4|75|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R1_MIN_VERTEX_COVER",
+    "run_id": "N6_R1_MIN_VERTEX_COVER|UM03-R1|50|4|75|ID03-SHARED-CORE|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N6_R1_MIN_VERTEX_COVER",
+    "run_id": "N6_R1_MIN_VERTEX_COVER|UM03-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N6_R1_MIN_VERTEX_COVER",
+    "run_id": "N6_R1_MIN_VERTEX_COVER|UM07|50|8|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N6_R1_MIN_VERTEX_COVER",
+    "run_id": "N6_R1_MIN_VERTEX_COVER|SC03-HOTSPOT|50|8|75|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MAX_CUT",
+    "run_id": "N8_R0_MAX_CUT|SC03-HOTSPOT|50|4|125|ID02-INDEPENDENT|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MAX_CUT",
+    "run_id": "N8_R0_MAX_CUT|SC02-STRATIFIED|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MAX_CUT",
+    "run_id": "N8_R0_MAX_CUT|SC01-WINDOW|50|4|125|ID02-INDEPENDENT|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MAX_CUT",
+    "run_id": "N8_R0_MAX_CUT|SC03-HOTSPOT|50|4|125|ID02-INDEPENDENT|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MAX_CUT",
+    "run_id": "N8_R0_MAX_CUT|UM03-R1|50|8|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MAX_CUT",
+    "run_id": "N8_R0_MAX_CUT|UM03-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N8_R0_MAX_CUT",
+    "run_id": "N8_R0_MAX_CUT|UM04-R1|50|8|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MAX_CUT",
+    "run_id": "N8_R0_MAX_CUT|UM04-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N8_R0_MIN_BISECTION",
+    "run_id": "N8_R0_MIN_BISECTION|UM07|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MIN_BISECTION",
+    "run_id": "N8_R0_MIN_BISECTION|SC03-HOTSPOT|50|4|125|ID02-INDEPENDENT|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MIN_BISECTION",
+    "run_id": "N8_R0_MIN_BISECTION|UM02-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MIN_BISECTION",
+    "run_id": "N8_R0_MIN_BISECTION|UM07|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MIN_BISECTION",
+    "run_id": "N8_R0_MIN_BISECTION|UM04-R1|50|8|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MIN_BISECTION",
+    "run_id": "N8_R0_MIN_BISECTION|UM04-R1|50|8|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MIN_BISECTION",
+    "run_id": "N8_R0_MIN_BISECTION|UM03-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N8_R0_MIN_BISECTION",
+    "run_id": "N8_R0_MIN_BISECTION|UM04-R1|50|8|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MIN_VERTEX_COVER",
+    "run_id": "N8_R0_MIN_VERTEX_COVER|UM02-R1|50|4|125|ID02-INDEPENDENT|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MIN_VERTEX_COVER",
+    "run_id": "N8_R0_MIN_VERTEX_COVER|SC02-STRATIFIED|50|4|125|ID02-INDEPENDENT|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MIN_VERTEX_COVER",
+    "run_id": "N8_R0_MIN_VERTEX_COVER|UM07|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MIN_VERTEX_COVER",
+    "run_id": "N8_R0_MIN_VERTEX_COVER|UM02-R1|50|4|75|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MIN_VERTEX_COVER",
+    "run_id": "N8_R0_MIN_VERTEX_COVER|UM04-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N8_R0_MIN_VERTEX_COVER",
+    "run_id": "N8_R0_MIN_VERTEX_COVER|SC03-HOTSPOT|50|8|125|ID03-SHARED-CORE|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R0_MIN_VERTEX_COVER",
+    "run_id": "N8_R0_MIN_VERTEX_COVER|UM03-R1|50|4|75|ID02-INDEPENDENT|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N8_R0_MIN_VERTEX_COVER",
+    "run_id": "N8_R0_MIN_VERTEX_COVER|UM07|50|4|75|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N8_R1_MAX_CUT",
+    "run_id": "N8_R1_MAX_CUT|UM07|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R1_MAX_CUT",
+    "run_id": "N8_R1_MAX_CUT|UM02-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R1_MAX_CUT",
+    "run_id": "N8_R1_MAX_CUT|UM07|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R1_MAX_CUT",
+    "run_id": "N8_R1_MAX_CUT|UM04-R1|50|4|125|ID02-INDEPENDENT|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R1_MAX_CUT",
+    "run_id": "N8_R1_MAX_CUT|SC01-WINDOW|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N8_R1_MAX_CUT",
+    "run_id": "N8_R1_MAX_CUT|UM04-R1|50|4|125|ID02-INDEPENDENT|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N8_R1_MAX_CUT",
+    "run_id": "N8_R1_MAX_CUT|UM03-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N8_R1_MAX_CUT",
+    "run_id": "N8_R1_MAX_CUT|UM03-R1|50|8|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R1_MIN_BISECTION",
+    "run_id": "N8_R1_MIN_BISECTION|UM03-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R1_MIN_BISECTION",
+    "run_id": "N8_R1_MIN_BISECTION|UM03-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R1_MIN_BISECTION",
+    "run_id": "N8_R1_MIN_BISECTION|UM04-R1|50|4|125|ID02-INDEPENDENT|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R1_MIN_BISECTION",
+    "run_id": "N8_R1_MIN_BISECTION|SC01-WINDOW|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R1_MIN_BISECTION",
+    "run_id": "N8_R1_MIN_BISECTION|UM04-R1|50|8|125|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R1_MIN_BISECTION",
+    "run_id": "N8_R1_MIN_BISECTION|UM07|50|8|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R1_MIN_BISECTION",
+    "run_id": "N8_R1_MIN_BISECTION|UM04-R1|50|4|125|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N8_R1_MIN_BISECTION",
+    "run_id": "N8_R1_MIN_BISECTION|UM02-R1|50|4|125|ID01-COMPLEMENTARY|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N8_R1_MIN_VERTEX_COVER",
+    "run_id": "N8_R1_MIN_VERTEX_COVER|UM02-R1|50|4|75|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R1_MIN_VERTEX_COVER",
+    "run_id": "N8_R1_MIN_VERTEX_COVER|UM04-R1|50|4|75|ID03-SHARED-CORE|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R1_MIN_VERTEX_COVER",
+    "run_id": "N8_R1_MIN_VERTEX_COVER|UM02-R1|50|4|75|ID01-COMPLEMENTARY|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R1_MIN_VERTEX_COVER",
+    "run_id": "N8_R1_MIN_VERTEX_COVER|SC02-STRATIFIED|50|4|75|ID05-IMBALANCED|PHYSICAL_ORDER",
+    "experts": 4,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "INHERITED"
+  },
+  {
+    "case_id": "N8_R1_MIN_VERTEX_COVER",
+    "run_id": "N8_R1_MIN_VERTEX_COVER|SC01-WINDOW|50|4|75|ID05-IMBALANCED|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N8_R1_MIN_VERTEX_COVER",
+    "run_id": "N8_R1_MIN_VERTEX_COVER|SC02-STRATIFIED|50|4|125|ID03-SHARED-CORE|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BLOCK_SWITCH_TASK",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N8_R1_MIN_VERTEX_COVER",
+    "run_id": "N8_R1_MIN_VERTEX_COVER|SC03-HOTSPOT|50|4|125|ID02-INDEPENDENT|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "EQUAL_INITIATION_QUOTA",
+    "panel": "NESTED_SPLIT"
+  },
+  {
+    "case_id": "N8_R1_MIN_VERTEX_COVER",
+    "run_id": "N8_R1_MIN_VERTEX_COVER|UM04-R1|50|4|75|ID03-SHARED-CORE|PHYSICAL_ORDER|NESTED8",
+    "experts": 8,
+    "source_protocol": "BUNDLE_QUERY",
+    "regime": "SHARED",
+    "panel": "NESTED_SPLIT"
+  }
+]
