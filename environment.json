@@ -1,0 +1,92 @@
+{
+  "project": {
+    "name": "Fractional-Order Collective Intelligence",
+    "abbreviation": "FOCI",
+    "version": "1.0.0",
+    "repository": "https://github.com/mahmoudrokaya/FOCI-Fractional-Order-Collective-Intelligence",
+    "license": "CC-BY-4.0"
+  },
+  "environment": {
+    "operating_system": {
+      "name": "Windows",
+      "version": null,
+      "architecture": null
+    },
+    "python": {
+      "implementation": null,
+      "version": "3.10.11",
+      "package_manager": "pip"
+    },
+    "hardware": {
+      "processor": null,
+      "physical_cpu_cores": null,
+      "logical_cpu_cores": null,
+      "system_memory_gb": null,
+      "gpu_model": null,
+      "gpu_required_for_core_experiments": false
+    }
+  },
+  "dependencies": {
+    "core": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "Pillow": "12.1.1",
+      "scikit-image": "0.25.2"
+    },
+    "supporting": {
+      "networkx": null,
+      "matplotlib": null,
+      "psutil": null
+    },
+    "optional": {
+      "torch": null
+    }
+  },
+  "execution": {
+    "computational_framework": "Python",
+    "optimization_accelerator_required": false,
+    "physical_distributed_execution": false,
+    "distributed_objective_evaluation": "Modeled",
+    "computational_cost_measurement": "Logical work",
+    "communication_cost_measurement": "Modeled wire bytes",
+    "semantic_acquisition_accounting": "Separate from optimization communication",
+    "resource_regimes": [
+      "TIGHT",
+      "BROAD"
+    ],
+    "proposal_ceiling_per_optimization_run": 4000
+  },
+  "reproducibility": {
+    "dependency_file": "requirements.txt",
+    "reproduction_guide": "REPRODUCIBILITY.md",
+    "data_availability_file": "DATA_AVAILABILITY.md",
+    "integrity_manifest": "MANIFEST.sha256",
+    "original_configurations_preserved": true,
+    "random_seed_policy": "Stage-specific seeds recorded in original execution artifacts",
+    "resource_budget_policy": "Matched source-dependent ceilings across comparative policies",
+    "benchmark_initialization": "Common semantic initialization procedure",
+    "original_feasible_witness_access": "Benchmark construction only",
+    "raw_dataset_distribution": false
+  },
+  "verification": {
+    "status": "Partial",
+    "core_dependency_versions_documented": true,
+    "supporting_dependency_versions_verified": false,
+    "hardware_specifications_verified": false,
+    "complete_environment_lock_verified": false,
+    "clean_environment_installation_tested": false,
+    "full_experimental_replay_verified": false,
+    "original_execution_code_hashes_matched": false,
+    "unavailable_value_representation": null
+  },
+  "notes": [
+    "This file documents the original reported experimental environment rather than a fully locked software environment.",
+    "Null values indicate information that has not yet been recovered or independently verified.",
+    "The core FOCI optimization experiments do not require GPU acceleration.",
+    "Optional GPU diagnostic dependencies are not required for the core experimental workflow.",
+    "Logical work and wire-byte accounting represent modeled resource costs rather than measured processor instructions or physical network traffic.",
+    "Exact experimental seeds, configurations, and source allocations are retained in the original execution artifacts.",
+    "Supporting package versions and hardware specifications should be updated only when verified against original environment records.",
+    "No unavailable environment values have been estimated."
+  ]
+}
